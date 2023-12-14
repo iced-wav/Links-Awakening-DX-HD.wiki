@@ -1,1 +1,1 @@
-Welcome to the Links-Awakening-DX-HD wiki!
+[Map Editor](https://github.com/ihm-tswow/Links-Awakening-DX-HD/wiki/Map-Editor)
